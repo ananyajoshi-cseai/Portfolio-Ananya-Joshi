@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio-ananya-joshi.vercel.app/sitemap.xml

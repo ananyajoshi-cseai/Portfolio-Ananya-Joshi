@@ -26,7 +26,7 @@ export function formatProfile(provider, value) {
     fields['leetcode.topPercentage'] = value.topPercentage === null ? '—' : `${value.topPercentage.toFixed(2)}%`;
     fields['leetcode.level'] = value.level || 'Unranked';
     fields['leetcode.heroLabel'] = `LeetCode Solved · ${value.medium} Medium`;
-    fields['leetcode.maxStreak'] = `${value.maxStreak} Days 🔥`;
+    fields['leetcode.maxStreak'] = `${value.maxStreak} Days`;
     fields['leetcode.activeDays'] = `${value.activeDays} Days`;
     for (const key of ['easy', 'medium', 'hard']) fields[`leetcode.${key}Width`] = `${value.solved ? (100 * value[key] / value.solved).toFixed(2) : 0}%`;
   } else {

@@ -1,4 +1,4 @@
-# ⚡ Ananya Joshi | Portfolio
+# Ananya Joshi | Portfolio
 
 Welcome to the repository of my personal portfolio website! 
 
@@ -86,7 +86,7 @@ environment. Add `-- --check` to fetch/validate without writing. Unit tests cove
 partial failures, invalid data, zero values, pagination, streak boundaries and
 rendered stats. Pull requests also check the live queries without publishing.
 
-## 📸 Preview images
+## Preview images
 
 Here is a glimpse of the portfolio interface:
 
@@ -102,33 +102,59 @@ Here is a glimpse of the portfolio interface:
 
 ---
 
-## 🚀 Features & Aesthetics
+## Presentation
 
-I designed this portfolio to have a high-tech, futuristic, and "cybernetic" aesthetic using deep dark modes, neon blue/cyan accents, and glassmorphism:
+The homepage opens with a compact navigation pill, a typographic intro, and a
+featured CareerPath AI walkthrough. The existing projects, profile stats, and
+credentials keep their links. Both themes use the same layout and typography.
+The default light theme uses a soft sky-blue gradient; the theme button still
+remembers a visitor's selection.
+Typography uses the same DM Sans font file and responsive sizing as the
+[reference portfolio](https://rriyansh-portfolio.resoagent.workers.dev/).
+The portrait and featured project use layered CSS perspective, inspired by
+[21st.dev’s Tilt Card](https://dev.21st.dev/%40tom_ui/components/tilt-card)
+without importing its React component. Mouse and pen can tilt the layers;
+touch scrolling and reduced-motion preferences don't trigger pointer tilt.
+The portfolio and its credentials remain readable with JavaScript disabled.
+DM Sans is distributed under the SIL Open Font License in `src/fonts/`.
 
-*   **Interactive Particle Canvas:** A dynamic, physics-based network background built from scratch using the HTML5 Canvas API to represent neural networks and nodes
-*   **Custom Cursor:** A trailing neon cursor that reacts and expands when hovering over interactive elements.
-*   **Glassmorphism UI:** Semi-transparent, blurred backdrop panels (`backdrop-filter`) that give a modern, sleek depth to the content.
-*   **Animated Marquee:** A smooth, infinitely scrolling display of my 20+ certifications.
-*   **Responsive Design:** Fully fluid layout utilizing CSS Grid and Flexbox, ensuring perfect viewing on desktops, tablets, and mobile devices.
+The three-panel project selector adapts the supplied expanding-card example to
+native HTML disclosures. Click or press Enter on a title to expand it. It
+works with JavaScript disabled and stacks vertically on narrow screens.
 
----
+The site uses HTML, CSS, and vanilla JavaScript with no build dependencies.
+Edit `src/editorial.css` for the homepage presentation and theme tokens.
+To preview the actual deploy output from the repository root:
 
-## 🛠️ Tech Stack
+```sh
+npm run build
+npm run check
+python3 -m http.server 8080 --directory dist
+```
 
-This project was intentionally built without heavy frontend frameworks to maximize performance, practice core web APIs, and maintain complete control over the DOM.
+Open `http://localhost:8080`. Check the Work and Contact links at desktop and
+phone widths, and toggle the theme before reloading.
 
-*   **HTML5:** Semantic structure and accessibility.
-*   **CSS3:** Advanced styling, CSS Variables, Keyframe Animations, Flexbox, CSS Grid, and custom scrollbars/selections.
-*   **Vanilla JavaScript (ES6+):** 
-    *   Canvas API rendering for the background.
-    *   Intersection Observer API for scroll-reveal animations and stat counters.
-    *   Custom typing text logic.
-    *   DOM manipulation for the interactive cursor.
+The supplied cloud photo is a local WebP background throughout the site. The
+Work area adds its own translucent blue layer. In “Inside the projects,” each
+screenshot sits to the left of the related content even on phones. Their
+motion follows the same scroll progress, does not auto-advance, and is disabled
+by the system’s reduced-motion setting. Content remains visible without
+JavaScript. See [visual sources and licenses](src/media/SOURCES.md).
 
----
+### Preview and search checks
 
-## 📂 Sections Included
+- At 320, 390, and desktop widths, confirm the journey images stay left of the
+  copy without horizontal scrolling, and open the first screenshot at full size.
+- Use Tab and Enter on the expanding project cards; confirm the homepage brand
+  tiles link to the named profiles. Turn on reduced motion and recheck the journey.
+- On production, verify that the canonical URL, social preview metadata, and
+  ProfilePage structured data agree with the root URL in `dist/sitemap.xml`.
+  If the production domain moves, update the canonical, metadata, schema,
+  sitemap, and robots sitemap URL together. These changes do not submit the
+  site for indexing.
+
+## Sections Included
 
 1.  **Hero:** Animated typing text, gradient titles, and quick links.
 2.  **Stats Dashboard:** Live counters reflecting my LeetCode progress, data points processed, and hackathon ranks.
@@ -142,7 +168,7 @@ This project was intentionally built without heavy frontend frameworks to maximi
 
 ---
 
-## 🤝 Collaborations & Open Source
+## Collaborations & Open Source
 
 A huge part of my journey involves building alongside amazing people. Special thanks to [Utkarsh Bharadwaj](https://utkarshbharadwaj.github.io/) for collaborating with me on **CipherInk** and **Hydro-Carbon AI**.
 
@@ -150,7 +176,7 @@ I actively contribute to the **GirlScript Summer of Code (GSSoC 2026)** in the A
 
 ---
 
-## 📬 Let's Connect
+## Let's Connect
 
 I'm currently exploring Research & Development, advanced Neural Networks (PINNs), and scalable backend architectures. I'm always open to new hackathon teams, open-source collaborations, or a chat about AI!
 

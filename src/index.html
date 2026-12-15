@@ -1,72 +1,304 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ananya Joshi | AI Developer</title>
-    <meta name="description" content="Ananya Joshi — CSE AI at IGDTUW, Women Who Master 2026 Grand Finale finalist, GSSoC contributor, and builder of intelligent, user-aware systems.">
+    <title>Ananya Joshi | AI Developer and Open-Source Contributor</title>
+    <meta name="description" content="Ananya Joshi builds explainable AI prototypes, tools for nonprofit operations, and career software. Explore her projects, research, and open-source work.">
+    <link rel="canonical" href="https://portfolio-ananya-joshi.vercel.app/">
+    <meta name="theme-color" content="#e9f6ff" media="(prefers-color-scheme: light)">
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Ananya Joshi | AI Developer and Open-Source Contributor">
+    <meta property="og:description" content="Ananya Joshi builds explainable AI prototypes, tools for nonprofit operations, and career software. Explore her projects, research, and open-source work.">
+    <meta property="og:url" content="https://portfolio-ananya-joshi.vercel.app/">
+    <meta property="og:image" content="https://portfolio-ananya-joshi.vercel.app/assets/profile.png">
+    <meta property="og:image:alt" content="Portrait of Ananya Joshi">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Ananya Joshi | AI Developer and Open-Source Contributor">
+    <meta name="twitter:description" content="Ananya Joshi builds explainable AI prototypes, tools for nonprofit operations, and career software. Explore her projects, research, and open-source work.">
+    <meta name="twitter:image" content="https://portfolio-ananya-joshi.vercel.app/assets/profile.png">
+    <meta name="twitter:image:alt" content="Portrait of Ananya Joshi">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://portfolio-ananya-joshi.vercel.app/",
+  "name": "Ananya Joshi | AI Developer and Open-Source Contributor",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://portfolio-ananya-joshi.vercel.app/#ananya-joshi",
+    "name": "Ananya Joshi",
+    "url": "https://portfolio-ananya-joshi.vercel.app/",
+    "image": "https://portfolio-ananya-joshi.vercel.app/assets/profile.png",
+    "sameAs": [
+      "https://github.com/ananyajoshi-cseai",
+      "https://www.linkedin.com/in/ananya-joshi-cseai/",
+      "https://www.kaggle.com/ananyajoshicseai"
+    ]
+  }
+}
+    </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@300;400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="editorial.css">
+    <link rel="stylesheet" href="cloud-theme.css">
 </head>
 <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
 
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <canvas id="bg-canvas"></canvas>
-
-    <nav id="navbar">
-        <a href="#" class="logo">AJ.</a>
+    <nav id="navbar" aria-label="Main navigation">
+        <a href="#hero" class="logo" aria-label="AJ. Ananya Joshi home">AJ.</a>
         <div class="nav-content">
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#education">Education</a></li>
-                <li><a href="#stack">Tech</a></li>
-                <li><a href="#profiles">Profiles</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#workshops">Workshops</a></li>
-                <li><a href="#hackathons">Journey</a></li>
                 <li><a href="#projects">Work</a></li>
-                <li><a href="#certifications">Certs</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
-                <i class="fa-solid fa-sun" id="theme-icon"></i>
+            <button id="theme-toggle" aria-label="Switch to dark theme">
+                <span class="theme-sun" aria-hidden="true">&#9728;</span><span class="theme-moon" aria-hidden="true">&#9790;</span>
             </button>
         </div>
     </nav>
 
+    <main id="main-content" tabindex="-1">
     <section id="hero" class="section">
-        <i class="fa-brands fa-python floating-icon fi-1"></i>
-        <i class="fa-brands fa-react floating-icon fi-2"></i>
-        <i class="fa-solid fa-brain floating-icon fi-3"></i>
-        <i class="fa-solid fa-database floating-icon fi-4"></i>
 
-        <div class="hero-container reveal">
+        <div class="hero-container">
             <div class="hero-text">
-                <p class="hero-mono">Hi, my name is</p>
-                <h1 class="hero-title"><span class="gradient-text">Ananya Joshi.</span></h1>
-                <h2 class="hero-subtitle">Building Scalable Intelligent Systems.</h2>
-
-                <div class="typing-container">
-                    <span id="typing-text"></span><span class="cursor"></span>
-                </div>
-
+                <h1 class="hero-title">Ananya Joshi<span>.</span></h1>
+                <p class="hero-subtitle">Building AI systems for real-world problems.</p>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn">Get In Touch</a>
+                    <a href="#projects" class="btn btn-primary">Explore my work <span aria-hidden="true">↘</span></a>
+                    <a href="#contact" class="btn">Get in touch</a>
+                </div>
+                <div class="hero-links" role="group" aria-label="Professional profiles">
+                    <a class="brand-tile brand-github" href="https://github.com/ananyajoshi-cseai" aria-label="GitHub" data-depth-scene>
+                        <span class="brand-face" data-depth-layer aria-hidden="true"><svg viewBox="0 0 496 512" aria-hidden="true" focusable="false"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></span>
+                    </a>
+                    <a class="brand-tile brand-linkedin" href="https://www.linkedin.com/in/ananya-joshi-cseai/" aria-label="LinkedIn" data-depth-scene>
+                        <span class="brand-face" data-depth-layer aria-hidden="true"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></span>
+                    </a>
+                    <a class="brand-tile brand-kaggle" href="https://www.kaggle.com/ananyajoshicseai" aria-label="Kaggle" data-depth-scene>
+                        <span class="brand-face" data-depth-layer aria-hidden="true"><svg viewBox="0 0 320 512" aria-hidden="true" focusable="false"><path d="M304.2 501.5L158.4 320.3 298.2 185c2.6-2.7 1.7-10.5-5.3-10.5h-69.2c-3.5 0-7 1.8-10.5 5.3L80.9 313.5V7.5q0-7.5-7.5-7.5H21.5Q14 0 14 7.5v497q0 7.5 7.5 7.5h51.9q7.5 0 7.5-7.5v-109l30.8-29.3 110.5 140.6c3 3.5 6.5 5.3 10.5 5.3h66.9q5.25 0 6-3z"/></svg></span>
+                    </a>
                 </div>
             </div>
 
-            <div class="hero-visual">
-                <div class="profile-img-wrapper">
-                    <img src="assets/profile.png" onerror="this.onerror=null; this.src='https://placehold.co/400x500/050508/00f0ff?text=Ananya+Joshi';" alt="Ananya Joshi">
-                    <div class="profile-img-overlay"></div>
+            <figure class="hero-visual" data-depth-scene>
+                <div class="portrait-stage" data-depth-layer>
+                    <span class="portrait-backplate" aria-hidden="true"></span>
+                    <div class="profile-img-wrapper">
+                        <img src="assets/profile.png" alt="Ananya Joshi">
+                    </div>
+                </div>
+            </figure>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <header class="work-header">
+            <h2 class="section-title">Selected work</h2>
+            <p>AI projects for career readiness, nonprofit operations, and explainable risk analysis.</p>
+        </header>
+        <div class="projects-grid">
+            <article class="project-card featured-project glass-panel reveal">
+                <div class="featured-story">
+                    <h3 class="project-title">CareerPath AI</h3>
+                    <p class="project-desc">An employment navigator built with AWS PartyRock. It reviews skills evidence, assesses role fit and opportunity credibility, then recommends one concrete next step.</p>
+                    <p class="project-recognition">Women Who Master 2026 · Grand Finale</p>
+                    <a class="btn btn-primary" href="https://lnkd.in/dEa6nGhr" target="_blank" rel="noopener noreferrer">Explore CareerPath AI <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="featured-workflow" data-depth-scene>
+                    <div class="workflow-board" data-depth-layer>
+                        <p class="work-eyebrow">How it works</p>
+                        <ol>
+                            <li>Audit skills evidence</li>
+                            <li>Check role fit and credibility</li>
+                            <li>Recommend one next action</li>
+                        </ol>
+                    </div>
+                </div>
+            </article>
+
+
+            <div class="project-selector" role="group" aria-label="Explore three projects">
+                <details name="deployed-projects" class="project-option" data-project-kind="risk" open>
+                    <summary>
+                        <span class="project-option-title">FraudLens</span>
+                        <span class="project-option-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="project-option-content">
+                        <div class="project-option-art" aria-hidden="true">
+                            <svg viewBox="0 0 145 125" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25">
+                                <path d="M20 73h25l11-19 12 29 14-39 14 27 29 2"/><path d="M106 38h19v19"/><path d="M125 38 99 61"/>
+                            </svg>
+                        </div>
+                        <p class="project-desc">AI-powered transaction risk analysis system prototype. Evaluates behavioral signals to identify suspicious activity, providing a 0–100 risk score, explainable insights, and recommended actions.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>FastAPI</span>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://fraudlens-9glw.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="FraudLens live demo">Live demo <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/ananyajoshi-cseai/FraudLens" target="_blank" rel="noopener noreferrer" aria-label="FraudLens source code">Source <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </details>
+                <details name="deployed-projects" class="project-option" data-project-kind="routing">
+                    <summary>
+                        <span class="project-option-title">Asar AI (ByteNova)</span>
+                        <span class="project-option-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="project-option-content">
+                        <div class="project-option-art" aria-hidden="true">
+                            <svg viewBox="0 0 145 125" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25">
+                                <path d="M34 63h34m0 0 34-23m-34 23 34 23"/><circle cx="34" cy="63" r="7"/><circle cx="68" cy="63" r="8"/><circle cx="103" cy="40" r="7"/><circle cx="103" cy="86" r="7"/>
+                            </svg>
+                        </div>
+                        <p class="project-desc">AI-powered platform for NGOs built to reduce operational chaos. Features Voice-Based Reporting, Smart Emergency Routing, and Paper-Free verification.</p>
+                        <div class="project-tech">
+                            <span>Gemini API</span>
+                            <span>React</span>
+                            <span>Flask</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://bytenova.onrender.com" target="_blank" rel="noopener noreferrer" aria-label="Asar AI (ByteNova) live demo">Live demo <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/ananyajoshi-cseai/ByteNova" target="_blank" rel="noopener noreferrer" aria-label="Asar AI (ByteNova) source code">Source <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </details>
+                <details name="deployed-projects" class="project-option" data-project-kind="career">
+                    <summary>
+                        <span class="project-option-title">CareerFlow AI</span>
+                        <span class="project-option-toggle" aria-hidden="true"></span>
+                    </summary>
+                    <div class="project-option-content">
+                        <div class="project-option-art" aria-hidden="true">
+                            <svg viewBox="0 0 145 125" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25">
+                                <rect x="45" y="30" width="44" height="64" rx="7"/><path d="M56 47h22M56 59h14m-14 12h12m16 15 8 8 16-18"/>
+                            </svg>
+                        </div>
+                        <p class="project-desc">GenAI-based career toolkit featuring an intelligent resume and cover letter generator coupled with automated job description analysis and a 'Battle Mode' for comparisons.</p>
+                        <div class="project-tech">
+                            <span>GenAI</span>
+                            <span>Streamlit</span>
+                            <span>REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://careerflow-ai.streamlit.app/" target="_blank" rel="noopener noreferrer" aria-label="CareerFlow AI live demo">Live demo <span aria-hidden="true">↗</span></a>
+                            <a href="https://github.com/ananyajoshi-cseai/CareerFlow-AI" target="_blank" rel="noopener noreferrer" aria-label="CareerFlow AI source code">Source <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </div>
+                </details>
+            </div>
+
+            <section class="project-journey" id="project-journey" aria-labelledby="journey-title">
+                <h3 id="journey-title">Inside the projects</h3>
+                <article class="journey-step">
+                    <a class="journey-media" href="media/fraudlens.webp" aria-label="Open image: FraudLens transaction risk dashboard" target="_blank" rel="noopener">
+                        <img src="media/fraudlens.webp" alt="FraudLens transaction risk dashboard" loading="lazy" decoding="async" width="1040" height="495">
+                    </a>
+                    <div class="journey-copy">
+                        <h4>Explain a risk score</h4>
+                        <p>FraudLens brings a risk score, its contributing signals, and suggested next steps together so a reviewer can see why a transaction was flagged.</p>
+                        <a class="journey-link" href="https://github.com/ananyajoshi-cseai/FraudLens">View source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="journey-step">
+                    <a class="journey-media" href="media/bytenova.webp" aria-label="Open image: Asar AI reporting interface" target="_blank" rel="noopener">
+                        <img src="media/bytenova.webp" alt="Asar AI reporting interface" loading="lazy" decoding="async" width="1040" height="437">
+                    </a>
+                    <div class="journey-copy">
+                        <h4>Turn field reports into actions</h4>
+                        <p>Asar AI helps nonprofit teams capture updates from voice notes and paper records, then route the issues that need attention.</p>
+                        <a class="journey-link" href="https://github.com/ananyajoshi-cseai/ByteNova">View source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+                <article class="journey-step">
+                    <a class="journey-media" href="media/careerflow.webp" aria-label="Open image: CareerFlow AI skill-match result" target="_blank" rel="noopener">
+                        <img src="media/careerflow.webp" alt="CareerFlow AI skill-match result and skill distribution" loading="lazy" decoding="async" width="1040" height="421">
+                    </a>
+                    <div class="journey-copy">
+                        <h4>Turn a job description into a plan</h4>
+                        <p>CareerFlow AI compares a résumé with a job description and helps draft application materials tailored to that role.</p>
+                        <a class="journey-link" href="https://github.com/ananyajoshi-cseai/CareerFlow-AI">View source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </article>
+            </section>
+
+            <div class="project-card glass-panel reveal">
+                <div class="project-top">
+                    <i class="fa-solid fa-shield-halved" style="font-size: 2rem; color: var(--neon-purple);"></i>
+                    <div class="project-links">
+                        <a href="https://cipherink.onrender.com/" target="_blank" rel="noopener noreferrer">Project details <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/ananyajoshi-cseai/CipherInk" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <h3 class="project-title">CipherInk</h3>
+                <p class="project-desc">Early-stage data security application prototype. Engineered foundational prototype logic prioritizing algorithmic efficiency and robust application structure within strict time constraints.</p>
+                <div style="margin-bottom: 1.5rem; font-size: 0.85rem; color: var(--text-muted); font-family: var(--font-mono);">
+                    <i class="fa-solid fa-user-group" style="color: var(--neon-purple); margin-right: 5px;"></i> Built with <a href="https://utkarshbharadwaj.github.io" target="_blank" rel="noopener noreferrer" style="color: var(--neon-blue); text-decoration: none; border-bottom: 1px dashed var(--neon-blue);">Utkarsh Bharadwaj</a>
+                </div>
+                <div class="project-tech">
+                    <span>Python</span>
+                    <span>Cryptography</span>
+                    <span>Hackathon Prototype</span>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel reveal">
+                <div class="project-top">
+                    <i class="fa-regular fa-folder fa-folder"></i>
+                    <div class="project-links">
+                        <a href="https://after-feel-poetry-collection.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/ananyajoshi-cseai/After-Feel-Poetry-collection" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <h3 class="project-title">After-Feel</h3>
+                <p class="project-desc">An AI Poetry Engine combining deep NLP scoring with Text-to-Speech integration to create an immersive emotional analysis system.</p>
+                <div class="project-tech">
+                    <span>NLP</span>
+                    <span>TTS API</span>
+                    <span>Python</span>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel reveal">
+                <div class="project-top">
+                    <i class="fa-regular fa-folder fa-folder"></i>
+                    <div class="project-links">
+                        <a href="https://ananyajoshi-cseai.github.io/bcs102-prep-hub/" target="_blank" rel="noopener noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                        <a href="https://github.com/ananyajoshi-cseai/BAS101-Exam-Dashboard" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <h3 class="project-title">IGDTUW Analytics Dashboard</h3>
+                <p class="project-desc">Interactive data insights platform built to process and visualize exam analytics for 500+ students with advanced charting.</p>
+                <div class="project-tech">
+                    <span>Data Viz</span>
+                    <span>Pandas</span>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+
+            <div class="project-card glass-panel reveal">
+                <div class="project-top">
+                    <i class="fa-regular fa-folder fa-folder"></i>
+                    <div class="project-links">
+                        <a href="https://github.com/ananyajoshi-cseai/Hydro-Carbon-AI" target="_blank" rel="noopener noreferrer">Source <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <h3 class="project-title">Hydro-Carbon AI</h3>
+                <p class="project-desc">Flagship AI-powered sustainability profiler. Predicts carbon and water footprint of code before execution using intelligent static analysis.</p>
+                <div class="project-tech">
+                    <span>FastAPI</span>
+                    <span>React</span>
+                    <span>AST Parsing</span>
                 </div>
             </div>
         </div>
@@ -81,17 +313,17 @@
             </div>
             <div class="stat-card glass-panel">
                 <i class="fa-solid fa-database"></i>
-                <div class="stat-number"><span class="counter" data-target="5000">0</span><span class="stat-plus">+</span></div>
+                <div class="stat-number"><span class="counter" data-target="5000">5000</span><span class="stat-plus">+</span></div>
                 <div class="stat-label">Data Points in NLP Pipelines</div>
             </div>
             <div class="stat-card glass-panel">
                 <i class="fa-solid fa-trophy"></i>
-                <div class="stat-number">Top <span class="counter" data-target="10">0</span></div>
+                <div class="stat-number">Top <span class="counter" data-target="10">10</span></div>
                 <div class="stat-label">Finalist — NIT Delhi Hackathon</div>
             </div>
             <div class="stat-card glass-panel">
                 <i class="fa-solid fa-microchip"></i>
-                <div class="stat-number"><span class="counter" data-target="10">0</span><span class="stat-plus">+</span></div>
+                <div class="stat-number"><span class="counter" data-target="10">10</span><span class="stat-plus">+</span></div>
                 <div class="stat-label">Data & Tech Projects Built</div>
             </div>
         </div>
@@ -149,7 +381,7 @@
                             <strong>Program:</strong> CSE AI · Class of 2029 <br>
                             <strong>CGPA:</strong> ~9.1 / 10.0 (Sem 1: 9.14, Sem 2: 9.05)
                         </p>
-                        <a href="https://www.resulthubdtu.com/IGDTUW/StudentProfile/2029/02101172025" target="_blank" class="btn-doc mt-4"><i class="fa-solid fa-chart-line"></i> View Detailed Semester Results</a>
+                        <a href="https://www.resulthubdtu.com/IGDTUW/StudentProfile/2029/02101172025" target="_blank" rel="noopener noreferrer" class="btn-doc mt-4"><i class="fa-solid fa-chart-line"></i> View Detailed Semester Results</a>
                     </div>
                     <div style="text-align: right; color: var(--text-muted); font-family: var(--font-mono); font-size: 0.85rem;">
                         <p>New Delhi, India</p>
@@ -168,7 +400,7 @@
                 <h3><i class="fa-solid fa-code"></i> Languages</h3>
                 <div class="tech-grid">
                     <div class="tech-item"><i class="fa-brands fa-python"></i> Python</div>
-                    <div class="tech-item"><i class="fa-solid fa-code"></i> C++</div>
+                    <div class="tech-item"><svg class="platform-icon platform-cplusplus" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z"/></svg> C++</div>
                     <div class="tech-item"><i class="fa-brands fa-js"></i> JavaScript (ES6+)</div>
                     <div class="tech-item"><i class="fa-solid fa-database"></i> SQL</div>
                 </div>
@@ -213,10 +445,10 @@
             <!-- Fallback values are refreshed from the saved daily profile snapshots. -->
             <div class="glass-panel reveal profile-card leetcode">
                 <div class="profile-header">
-                    <i class="fa-solid fa-code profile-icon"></i>
+                    <svg class="platform-icon platform-leetcode" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
                     <div>
                         <h3>LeetCode</h3>
-                        <a href="https://leetcode.com/u/ananyajoshi-cseai/" target="_blank" class="profile-link">ananyajoshi-cseai <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.7rem;"></i></a>
+                        <a href="https://leetcode.com/u/ananyajoshi-cseai/" target="_blank" rel="noopener noreferrer" class="profile-link">ananyajoshi-cseai <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.7rem;"></i></a>
                     </div>
                 </div>
 
@@ -256,10 +488,10 @@
 
                 <div class="mt-2 text-sm" style="color: var(--text-muted); line-height: 1.8; font-family: var(--font-mono); font-size: 0.85rem; margin-top: 1.5rem;">
                     <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--glass-border); padding-bottom: 0.5rem; margin-bottom: 0.5rem;">
-                        <span>Max Streak:</span> <span style="color: #FFA116; font-weight: bold;" data-stat="leetcode.maxStreak">154 Days 🔥</span>
+                        <span>Max Streak:</span> <span class="leetcode-streak" data-stat="leetcode.maxStreak">154 Days</span>
                     </div>
                     <div style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--glass-border); padding-bottom: 0.5rem; margin-bottom: 0.5rem;">
-                        <span>Active Days:</span> <span style="color: #00EA64; font-weight: bold;" data-stat="leetcode.activeDays">251 Days</span>
+                        <span>Active Days:</span> <span class="leetcode-active-days" data-stat="leetcode.activeDays">251 Days</span>
                     </div>
                     <div style="display: flex; justify-content: space-between; padding-bottom: 0.5rem;">
                         <span>Past Year Submissions:</span> <span style="color: var(--neon-purple); font-weight: bold;" data-stat="leetcode.submissions">484</span>
@@ -277,7 +509,7 @@
                     <i class="fa-brands fa-github profile-icon"></i>
                     <div>
                         <h3>GitHub</h3>
-                        <a href="https://github.com/ananyajoshi-cseai" target="_blank" class="profile-link">ananyajoshi-cseai <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.7rem;"></i></a>
+                        <a href="https://github.com/ananyajoshi-cseai" target="_blank" rel="noopener noreferrer" class="profile-link">ananyajoshi-cseai <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.7rem;"></i></a>
                     </div>
                 </div>
                 <div class="profile-stats">
@@ -319,14 +551,14 @@
                     <i class="fa-brands fa-kaggle profile-icon"></i>
                     <div>
                         <h3>Kaggle</h3>
-                        <a href="https://www.kaggle.com/ananyajoshicseai" target="_blank" class="profile-link">ananyajoshicseai <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.7rem;"></i></a>
+                        <a href="https://www.kaggle.com/ananyajoshicseai" target="_blank" rel="noopener noreferrer" class="profile-link">ananyajoshicseai <i class="fa-solid fa-arrow-up-right-from-square" style="font-size: 0.7rem;"></i></a>
                     </div>
                 </div>
                 <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 0.5rem;">
 
                     <div style="flex: 0 1 250px; background: var(--stat-bg); border: 1px solid var(--glass-border); border-radius: 8px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;">
                         <div style="font-size: 3rem; font-weight: bold; color: #20BEFF; line-height: 1;">129</div>
-                        <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 1.5rem; margin-top: 0.5rem;">Day Login Streak 🔥</div>
+                        <div style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: 1.5rem; margin-top: 0.5rem;">Day Login Streak </div>
 
                         <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%;">
                             <div style="background: var(--glass-bg); padding: 5px; border-radius: 4px;">
@@ -351,7 +583,7 @@
                         </ul>
 
                         <div class="btn-container" style="margin-top: auto;">
-                            <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_datascience-kaggle-python-activity-7430920796782460928-60cx" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Kaggle Post</a>
+                            <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_datascience-kaggle-python-activity-7430920796782460928-60cx" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Kaggle Post</a>
                         </div>
                     </div>
                 </div>
@@ -394,9 +626,9 @@
                     <li style="position: relative; padding-left: 1.8rem;"><span style="position: absolute; left: 0; color: var(--neon-blue);"><i class="fa-solid fa-angle-right"></i></span> <strong>Open Source:</strong> Committing production-grade code to the COE-AI GitHub repository via weekly PRs.</li>
                 </ul>
                 <div class="btn-container">
-                    <a href="certificates/MLinternship.png" target="_blank" class="btn-doc"><i class="fa-regular fa-image"></i> View Acceptance Proof</a>
+                    <a href="certificates/MLinternship.png" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-image"></i> View Acceptance Proof</a>
                     <a href="certificates/ml_internship_certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-file-pdf"></i> View Certificate</a>
-                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_machinelearning-generativeai-researchanddevelopment-ugcPost-7467537846665392130-Pvyj" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Announcement</a>
+                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_machinelearning-generativeai-researchanddevelopment-ugcPost-7467537846665392130-Pvyj" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Announcement</a>
                 </div>
             </div>
 
@@ -417,8 +649,8 @@
                     Completed 150+ hours of On-The-Job training focused on technical and functional testing of the PRAM Edu Mobile App.
                 </p>
                 <div class="btn-container">
-                    <a href="certificates/PRAM edu internship.jpeg" target="_blank" class="btn-doc"><i class="fa-regular fa-image"></i> View Internship Certificate</a>
-                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_the-verified-growth-slide-deck-structure-activity-7437837314506002432-B7WP" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post on LinkedIn</a>
+                    <a href="certificates/PRAM edu internship.jpeg" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-image"></i> View Internship Certificate</a>
+                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_the-verified-growth-slide-deck-structure-activity-7437837314506002432-B7WP" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post on LinkedIn</a>
                 </div>
             </div>
 
@@ -442,9 +674,9 @@
                     <li style="position: relative; padding-left: 1.8rem;"><span style="position: absolute; left: 0; color: var(--text-muted);"><i class="fa-solid fa-angle-right"></i></span> Enhancing project features, optimizing codebases, and resolving critical issues across multiple tech stacks.</li>
                 </ul>
                 <div class="btn-container">
-                    <a href="certificates/gssoc.png" target="_blank" class="btn-doc"><i class="fa-regular fa-image"></i> View Acceptance Proof</a>
+                    <a href="certificates/gssoc.png" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-image"></i> View Acceptance Proof</a>
                     <a href="certificates/gssoc_certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-file-pdf"></i> View Certificate</a>
-                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_gssoc2026-girlscript-opensource-activity-7452196981680021504-5Bkx" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Selection Post</a>
+                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_gssoc2026-girlscript-opensource-activity-7452196981680021504-5Bkx" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Selection Post</a>
                 </div>
             </div>
 
@@ -475,7 +707,7 @@
                     <li style="position: relative; padding-left: 1.8rem;"><span style="position: absolute; left: 0; color: var(--text-muted);"><i class="fa-solid fa-angle-right"></i></span> <strong>Topics Explored:</strong> Generative AI, AI Agents, RAG, AI Studio, Cloud Run, and CX Agents.</li>
                 </ul>
                 <div class="btn-container">
-                    <a href="https://lnkd.in/p/df4iZBNa" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post on LinkedIn</a>
+                    <a href="https://lnkd.in/p/df4iZBNa" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post on LinkedIn</a>
                 </div>
             </div>
 
@@ -484,7 +716,7 @@
                 <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
                     <div>
                         <h3 style="font-size: 1.6rem; color: var(--text-main); margin-bottom: 0.3rem;">SheFi Season 17 Scholar</h3>
-                        <div style="color: #14F195; font-family: var(--font-mono); font-size: 0.95rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <div class="shefi-brand-label" style="font-family: var(--font-mono); font-size: 0.95rem; display: flex; align-items: center; gap: 0.5rem;">
                             <i class="fa-brands fa-ethereum"></i> Global Web3 & DeFi Scholarship
                         </div>
                     </div>
@@ -500,7 +732,7 @@
                 </div>
 
                 <div class="btn-container">
-                    <a href="https://lnkd.in/p/gFSw3a3K" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Announcement on LinkedIn</a>
+                    <a href="https://lnkd.in/p/gFSw3a3K" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Announcement on LinkedIn</a>
                 </div>
             </div>
 
@@ -532,8 +764,8 @@
                 </div>
 
                 <div class="btn-container">
-                    <a href="certificates/Workshop_certificate.jpeg" target="_blank" class="btn-doc"><i class="fa-solid fa-atom"></i> View Certificate</a>
-                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_machinelearning-artificialintelligence-iitropar-ugcPost-7482632257019740160-s5L6" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Insights on LinkedIn</a>
+                    <a href="certificates/Workshop_certificate.jpeg" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-solid fa-atom"></i> View Certificate</a>
+                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_machinelearning-artificialintelligence-iitropar-ugcPost-7482632257019740160-s5L6" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Insights on LinkedIn</a>
                 </div>
             </div>
 
@@ -551,7 +783,7 @@
                     Engaged with the global tech community in the Microsoft Ignite Room, exploring industry trends, cloud innovations, and the empowering journey of Women in Tech.
                 </p>
                 <div class="btn-container">
-                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_microsoft-igniteroom-womenintech-activity-7433750076352593920-NcQF" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post on LinkedIn</a>
+                    <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_microsoft-igniteroom-womenintech-activity-7433750076352593920-NcQF" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post on LinkedIn</a>
                 </div>
             </div>
 
@@ -603,8 +835,8 @@
                         <li>Focused on innovative prompt engineering and intelligent agent routing.</li>
                     </ul>
                     <div class="hackathon-actions">
-                        <a href="https://promptwars.in/solutionchallenge2026.html" target="_blank" class="btn-doc"><i class="fa-solid fa-globe"></i> Event Page</a>
-                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_asarai-bytenova-promptwars-activity-7469953931184488448-TgKz" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Solution Pitch</a>
+                        <a href="https://promptwars.in/solutionchallenge2026.html" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-solid fa-globe"></i> Event Page</a>
+                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_asarai-bytenova-promptwars-activity-7469953931184488448-TgKz" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Solution Pitch</a>
                     </div>
                 </div>
             </div>
@@ -620,8 +852,8 @@
                         <li><strong>Experience:</strong> 24-hour live coding sprint on campus.</li>
                     </ul>
                     <div class="hackathon-actions">
-                        <a href="certificates/Vihaan_Certificate.pdf" target="_blank" class="btn-doc"><i class="fa-regular fa-file-pdf"></i> View Certificate</a>
-                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_vihaan9-ieeedtu-styloguard-activity-7449675963141074944-EQyZ" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post</a>
+                        <a href="certificates/Vihaan_Certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-file-pdf"></i> View Certificate</a>
+                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_vihaan9-ieeedtu-styloguard-activity-7449675963141074944-EQyZ" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post</a>
                     </div>
                 </div>
             </div>
@@ -637,8 +869,8 @@
                         <li>Mapped 15+ injury types to muscle groups dynamically using GSQL.</li>
                     </ul>
                     <div class="hackathon-actions">
-                        <a href="certificates/devcation participation certificate hackathon.pdf" target="_blank" class="btn-doc"><i class="fa-regular fa-file-pdf"></i> View Certificate</a>
-                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_devcation-tigergraph-healthtech-activity-7448415623438680064-rmJd" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post</a>
+                        <a href="certificates/devcation participation certificate hackathon.pdf" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-file-pdf"></i> View Certificate</a>
+                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_devcation-tigergraph-healthtech-activity-7448415623438680064-rmJd" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post</a>
                     </div>
                 </div>
             </div>
@@ -649,13 +881,13 @@
                     <h3>NIT Delhi Hackathon</h3>
                     <span class="timeline-subtitle">Top 10 Finalist (150+ Teams)</span>
                     <ul>
-                        <li><strong>Built:</strong> Hydro-Carbon AI (Green AI Linter) with <a href="https://utkarshbharadwaj.github.io/" target="_blank" style="color: var(--neon-blue); text-decoration: none;">Utkarsh Bharadwaj</a></li>
+                        <li><strong>Built:</strong> Hydro-Carbon AI (Green AI Linter) with <a href="https://utkarshbharadwaj.github.io/" target="_blank" rel="noopener noreferrer" style="color: var(--neon-blue); text-decoration: none;">Utkarsh Bharadwaj</a></li>
                         <li>Used AST parsing to predict carbon footprint before code execution.</li>
                         <li>Mapped conceptual FLOPs to real-world carbon intensity.</li>
                     </ul>
                     <div class="hackathon-actions">
-                        <a href="certificates/nit delhi certificate.png" target="_blank" class="btn-doc"><i class="fa-regular fa-image"></i> View Certificate</a>
-                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_hackathon-experience-nit-delhi-activity-7444579262743080960-iDhG" target="_blank" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post</a>
+                        <a href="certificates/nit delhi certificate.png" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-regular fa-image"></i> View Certificate</a>
+                        <a href="https://www.linkedin.com/posts/ananya-joshi-cseai_hackathon-experience-nit-delhi-activity-7444579262743080960-iDhG" target="_blank" rel="noopener noreferrer" class="btn-doc"><i class="fa-brands fa-linkedin" style="color: #0A66C2;"></i> Read Post</a>
                     </div>
                 </div>
             </div>
@@ -663,214 +895,40 @@
         </div>
     </section>
 
-    <section id="projects" class="section">
-        <h2 class="section-title reveal">Deployed Impact</h2>
-        <div class="projects-grid">
-            <article class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-solid fa-compass" style="font-size: 2rem; color: var(--neon-blue);" aria-hidden="true"></i>
-                    <div class="project-links">
-                        <a href="https://lnkd.in/dEa6nGhr" target="_blank" rel="noopener noreferrer" aria-label="Explore CareerPath AI" title="Explore CareerPath AI"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">CareerPath AI</h3>
-                <p class="project-desc">An Employment Navigator built in AWS PartyRock to turn learning into job readiness. Audits skills evidence, assesses role fit and employment readiness, checks opportunity credibility, and recommends one specific next action.</p>
-                <p class="project-recognition">Women Who Master 2026 · Grand Finale</p>
-                <div class="project-tech">
-                    <span>AWS PartyRock</span>
-                    <span>GenAI</span>
-                    <span>Product Thinking</span>
-                </div>
-            </article>
 
-
-            <div class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-regular fa-folder fa-folder"></i>
-                    <div class="project-links">
-                        <a href="https://fraudlens-9glw.onrender.com/" target="_blank" title="Live Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        <a href="https://github.com/ananyajoshi-cseai/FraudLens" target="_blank" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">FraudLens</h3>
-                <p class="project-desc">AI-powered transaction risk analysis system prototype. Evaluates behavioral signals to identify suspicious activity, providing a 0–100 risk score, explainable insights, and recommended actions.</p>
-                <div class="project-tech">
-                    <span>Python</span>
-                    <span>FastAPI</span>
-                    <span>MongoDB</span>
-                </div>
-            </div>
-
-            <div class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-regular fa-folder fa-folder"></i>
-                    <div class="project-links">
-                        <a href="https://bytenova.onrender.com" target="_blank" title="Live Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        <a href="https://github.com/ananyajoshi-cseai/ByteNova" target="_blank" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">Asar AI (ByteNova)</h3>
-                <p class="project-desc">AI-powered platform for NGOs built to reduce operational chaos. Features Voice-Based Reporting, Smart Emergency Routing, and Paper-Free verification.</p>
-                <div class="project-tech">
-                    <span>Gemini API</span>
-                    <span>React</span>
-                    <span>Flask</span>
-                </div>
-            </div>
-
-            <div class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-regular fa-folder fa-folder"></i>
-                    <div class="project-links">
-                        <a href="https://careerflow-ai.streamlit.app/" target="_blank" title="Live Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        <a href="https://github.com/ananyajoshi-cseai/CareerFlow-AI" target="_blank" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">CareerFlow AI</h3>
-                <p class="project-desc">GenAI-based career toolkit featuring an intelligent resume and cover letter generator coupled with automated job description analysis and a 'Battle Mode' for comparisons.</p>
-                <div class="project-tech">
-                    <span>GenAI</span>
-                    <span>Streamlit</span>
-                    <span>REST API</span>
-                </div>
-            </div>
-
-            <div class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-solid fa-shield-halved" style="font-size: 2rem; color: var(--neon-purple);"></i>
-                    <div class="project-links">
-                        <a href="https://cipherink.onrender.com/" target="_blank" title="Project Details"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        <a href="https://github.com/ananyajoshi-cseai/CipherInk" target="_blank" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">CipherInk</h3>
-                <p class="project-desc">Early-stage data security application prototype. Engineered foundational prototype logic prioritizing algorithmic efficiency and robust application structure within strict time constraints.</p>
-                <div style="margin-bottom: 1.5rem; font-size: 0.85rem; color: var(--text-muted); font-family: var(--font-mono);">
-                    <i class="fa-solid fa-user-group" style="color: var(--neon-purple); margin-right: 5px;"></i> Built with <a href="https://utkarshbharadwaj.github.io" target="_blank" style="color: var(--neon-blue); text-decoration: none; border-bottom: 1px dashed var(--neon-blue);">Utkarsh Bharadwaj</a>
-                </div>
-                <div class="project-tech">
-                    <span>Python</span>
-                    <span>Cryptography</span>
-                    <span>Hackathon Prototype</span>
-                </div>
-            </div>
-
-            <div class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-regular fa-folder fa-folder"></i>
-                    <div class="project-links">
-                        <a href="https://after-feel-poetry-collection.vercel.app/" target="_blank" title="Live Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        <a href="https://github.com/ananyajoshi-cseai/After-Feel-Poetry-collection" target="_blank" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">After-Feel</h3>
-                <p class="project-desc">An AI Poetry Engine combining deep NLP scoring with Text-to-Speech integration to create an immersive emotional analysis system.</p>
-                <div class="project-tech">
-                    <span>NLP</span>
-                    <span>TTS API</span>
-                    <span>Python</span>
-                </div>
-            </div>
-
-            <div class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-regular fa-folder fa-folder"></i>
-                    <div class="project-links">
-                        <a href="https://ananyajoshi-cseai.github.io/bcs102-prep-hub/" target="_blank" title="Live Website"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
-                        <a href="https://github.com/ananyajoshi-cseai/BAS101-Exam-Dashboard" target="_blank" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">IGDTUW Analytics Dashboard</h3>
-                <p class="project-desc">Interactive data insights platform built to process and visualize exam analytics for 500+ students with advanced charting.</p>
-                <div class="project-tech">
-                    <span>Data Viz</span>
-                    <span>Pandas</span>
-                    <span>JavaScript</span>
-                </div>
-            </div>
-
-            <div class="project-card glass-panel reveal">
-                <div class="project-top">
-                    <i class="fa-regular fa-folder fa-folder"></i>
-                    <div class="project-links">
-                        <a href="https://github.com/ananyajoshi-cseai/Hydro-Carbon-AI" target="_blank" title="GitHub Repo"><i class="fa-brands fa-github"></i></a>
-                    </div>
-                </div>
-                <h3 class="project-title">Hydro-Carbon AI</h3>
-                <p class="project-desc">Flagship AI-powered sustainability profiler. Predicts carbon and water footprint of code before execution using intelligent static analysis.</p>
-                <div class="project-tech">
-                    <span>FastAPI</span>
-                    <span>React</span>
-                    <span>AST Parsing</span>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <section id="certifications" class="section reveal">
         <div class="max-w-7xl mx-auto w-full px-6">
             <h2 class="section-title">Licenses & Certifications</h2>
         </div>
 
-        <div class="marquee-container">
-            <div class="marquee-content">
+        <div class="credential-grid">
+            <div class="glass-panel cert-card flex-shrink-0" style="border-color: var(--neon-purple);">
+                <i class="fa-solid fa-atom" style="color: var(--neon-purple);"></i>
+                <h4>NS2ML-DE 2026 Workshop</h4>
+                <p>IIT Ropar • Foundational Math & PINNs</p>
+                <a href="certificates/Workshop_certificate.jpeg" target="_blank" rel="noopener noreferrer" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
 
-                <div class="glass-panel cert-card flex-shrink-0" style="border-color: var(--neon-purple);">
-                    <i class="fa-solid fa-atom" style="color: var(--neon-purple);"></i>
-                    <h4>NS2ML-DE 2026 Workshop</h4>
-                    <p>IIT Ropar • Foundational Math & PINNs</p>
-                    <a href="certificates/Workshop_certificate.jpeg" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
+            <div class="glass-panel cert-card flex-shrink-0">
+                <i class="fa-brands fa-hackerrank" style="color: #00EA64;"></i>
+                <h4>Software Engineer Intern</h4>
+                <p>HackerRank • Verified Role Certification</p>
+                <a href="certificates/software_engineer_intern certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
 
-                <div class="glass-panel cert-card flex-shrink-0">
-                    <i class="fa-brands fa-hackerrank" style="color: #00EA64;"></i>
-                    <h4>Software Engineer Intern</h4>
-                    <p>HackerRank • Verified Role Certification</p>
-                    <a href="certificates/software_engineer_intern certificate.pdf" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
+            <div class="glass-panel cert-card flex-shrink-0">
+                <i class="fa-brands fa-hackerrank" style="color: #00EA64;"></i>
+                <h4>SQL (Advanced)</h4>
+                <p>HackerRank • Complex query optimization</p>
+                <a href="certificates/sql_advanced certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
 
-                <div class="glass-panel cert-card flex-shrink-0">
-                    <i class="fa-brands fa-hackerrank" style="color: #00EA64;"></i>
-                    <h4>SQL (Advanced)</h4>
-                    <p>HackerRank • Complex query optimization</p>
-                    <a href="certificates/sql_advanced certificate.pdf" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-
-                <div class="glass-panel cert-card flex-shrink-0">
-                    <i class="fa-brands fa-kaggle" style="color: #20BEFF;"></i>
-                    <h4>Python Coder Badge</h4>
-                    <p>Kaggle • Verified coding capabilities</p>
-                    <a href="certificates/Python Coder.png" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-
-                <!-- Duplicate Set for Seamless Loop -->
-                <div class="glass-panel cert-card flex-shrink-0" style="border-color: var(--neon-purple);">
-                    <i class="fa-solid fa-atom" style="color: var(--neon-purple);"></i>
-                    <h4>NS2ML-DE 2026 Workshop</h4>
-                    <p>IIT Ropar • Foundational Math & PINNs</p>
-                    <a href="certificates/Workshop_certificate.jpeg" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-
-                <div class="glass-panel cert-card flex-shrink-0">
-                    <i class="fa-brands fa-hackerrank" style="color: #00EA64;"></i>
-                    <h4>Software Engineer Intern</h4>
-                    <p>HackerRank • Verified Role Certification</p>
-                    <a href="certificates/software_engineer_intern certificate.pdf" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-
-                <div class="glass-panel cert-card flex-shrink-0">
-                    <i class="fa-brands fa-hackerrank" style="color: #00EA64;"></i>
-                    <h4>SQL (Advanced)</h4>
-                    <p>HackerRank • Complex query optimization</p>
-                    <a href="certificates/sql_advanced certificate.pdf" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
-
-                <div class="glass-panel cert-card flex-shrink-0">
-                    <i class="fa-brands fa-kaggle" style="color: #20BEFF;"></i>
-                    <h4>Python Coder Badge</h4>
-                    <p>Kaggle • Verified coding capabilities</p>
-                    <a href="certificates/Python Coder.png" target="_blank" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
-                </div>
+            <div class="glass-panel cert-card flex-shrink-0">
+                <i class="fa-brands fa-kaggle" style="color: #20BEFF;"></i>
+                <h4>Python Coder Badge</h4>
+                <p>Kaggle • Verified coding capabilities</p>
+                <a href="certificates/Python Coder.png" target="_blank" rel="noopener noreferrer" class="cert-link">View Credential <i class="fa-solid fa-arrow-right"></i></a>
             </div>
         </div>
     </section>
@@ -883,28 +941,31 @@
             <a href="mailto:ananyajoshi.cseai@gmail.com" class="btn btn-primary" style="font-size: 1.2rem; padding: 1.2rem 2.5rem;">Say Hello <i class="fa-regular fa-paper-plane" style="margin-left: 8px;"></i></a>
 
             <div class="social-links">
-                <a href="https://www.linkedin.com/in/ananya-joshi-cseai/" target="_blank" class="social-link" aria-label="LinkedIn">
+                <a href="https://www.linkedin.com/in/ananya-joshi-cseai/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
                     <i class="fa-brands fa-linkedin-in"></i>
                 </a>
-                <a href="https://github.com/ananyajoshi-cseai" target="_blank" class="social-link" aria-label="GitHub">
+                <a href="https://github.com/ananyajoshi-cseai" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
                     <i class="fa-brands fa-github"></i>
                 </a>
-                <a href="https://leetcode.com/u/ananyajoshi-cseai/" target="_blank" class="social-link" aria-label="LeetCode">
-                    <i class="fa-solid fa-code"></i>
+                <a href="https://leetcode.com/u/ananyajoshi-cseai/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LeetCode">
+                    <svg class="platform-icon platform-leetcode" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/></svg>
                 </a>
-                <a href="https://www.kaggle.com/ananyajoshicseai" target="_blank" class="social-link" aria-label="Kaggle">
+                <a href="https://www.kaggle.com/ananyajoshicseai" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Kaggle">
                     <i class="fa-brands fa-kaggle"></i>
                 </a>
             </div>
         </div>
     </section>
 
+    </main>
+
     <footer>
-        <p>Designed & Built by Ananya Joshi &copy; 2026</p>
-        <p style="margin-top: 5px; color: var(--neon-blue); opacity: 0.7;">Architecting the future, one node at a time.</p>
+        <p>&copy; 2026 Ananya Joshi</p>
     </footer>
 
     <script src="script.js"></script>
     <script type="module" src="profile-stats.js"></script>
+    <script type="module" src="project-motion.js"></script>
+    <script type="module" src="journey-motion.js"></script>
 </body>
 </html>
