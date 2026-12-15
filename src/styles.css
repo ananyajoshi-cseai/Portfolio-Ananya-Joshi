@@ -1366,3 +1366,21 @@
             .timeline-content { padding: 1.25rem; }
             .btn-doc { max-width: 100%; width: auto; }
         }
+
+        .skip-link {
+            position: fixed;
+            inset-block-start: 1rem;
+            inset-inline-start: 1rem;
+            z-index: 10000;
+            padding: 0.75rem 1rem;
+            border-radius: 0.5rem;
+            background: var(--bg-color);
+            color: var(--text-main);
+            transform: translateY(calc(-100% - 2rem));
+        }
+
+        .skip-link:focus {
+            transform: none;
+            outline: 2px solid currentColor;
+            outline-offset: 2px;
+        }
