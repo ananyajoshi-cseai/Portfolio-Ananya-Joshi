@@ -102,31 +102,26 @@ Here is a glimpse of the portfolio interface:
 
 ---
 
-## 🚀 Features & Aesthetics
+## Presentation
 
-I designed this portfolio to have a high-tech, futuristic, and "cybernetic" aesthetic using deep dark modes, neon blue/cyan accents, and glassmorphism:
+The homepage opens with a compact navigation pill, a typographic intro, and a
+featured CareerPath AI walkthrough. The existing projects, profile stats, and
+credentials keep their links. Both themes use the same layout and typography.
+Short CSS entrances respect the system’s reduced-motion setting; the portfolio
+and its credentials remain readable with JavaScript disabled.
 
-*   **Interactive Particle Canvas:** A dynamic, physics-based network background built from scratch using the HTML5 Canvas API to represent neural networks and nodes
-*   **Custom Cursor:** A trailing neon cursor that reacts and expands when hovering over interactive elements.
-*   **Glassmorphism UI:** Semi-transparent, blurred backdrop panels (`backdrop-filter`) that give a modern, sleek depth to the content.
-*   **Animated Marquee:** A smooth, infinitely scrolling display of my 20+ certifications.
-*   **Responsive Design:** Fully fluid layout utilizing CSS Grid and Flexbox, ensuring perfect viewing on desktops, tablets, and mobile devices.
+The site uses HTML, CSS, and vanilla JavaScript with no build dependencies.
+Edit `src/editorial.css` for the homepage presentation and theme tokens.
+To preview the actual deploy output from the repository root:
 
----
+```sh
+npm run build
+npm run check
+python3 -m http.server 8080 --directory dist
+```
 
-## 🛠️ Tech Stack
-
-This project was intentionally built without heavy frontend frameworks to maximize performance, practice core web APIs, and maintain complete control over the DOM.
-
-*   **HTML5:** Semantic structure and accessibility.
-*   **CSS3:** Advanced styling, CSS Variables, Keyframe Animations, Flexbox, CSS Grid, and custom scrollbars/selections.
-*   **Vanilla JavaScript (ES6+):** 
-    *   Canvas API rendering for the background.
-    *   Intersection Observer API for scroll-reveal animations and stat counters.
-    *   Custom typing text logic.
-    *   DOM manipulation for the interactive cursor.
-
----
+Open `http://localhost:8080`. Check the Work and Contact links at desktop and
+phone widths, and toggle the theme before reloading.
 
 ## 📂 Sections Included
 
