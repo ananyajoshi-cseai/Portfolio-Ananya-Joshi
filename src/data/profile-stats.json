@@ -1,30 +1,30 @@
 {
   "github": {
     "username": "ananyajoshi-cseai",
-    "updatedAt": "2026-12-25T10:22:04.784Z",
+    "updatedAt": "2026-12-26T09:49:39.021Z",
     "commits": 954,
     "pullRequests": 113,
     "mergedPRs": 110,
     "issues": 34,
     "stars": 50,
     "contributedRepos": 18,
-    "contributions": 1324,
-    "currentStreak": 0,
+    "contributions": 1364,
+    "currentStreak": 1,
     "longestStreak": 78
   },
   "leetcode": {
     "username": "ananyajoshi-cseai",
-    "updatedAt": "2026-12-25T10:22:04.784Z",
-    "solved": 533,
-    "easy": 167,
-    "medium": 259,
+    "updatedAt": "2026-12-26T09:49:39.021Z",
+    "solved": 535,
+    "easy": 168,
+    "medium": 260,
     "hard": 107,
     "rating": 2075.346395000384,
     "topPercentage": 1.79,
     "level": "Knight",
     "badges": 16,
     "maxStreak": 154,
-    "activeDays": 329,
-    "submissions": 575
+    "activeDays": 331,
+    "submissions": 577
   }
 }
